@@ -1,0 +1,12 @@
+/target
+
+# Uncomment if this is a library crate:
+# Cargo.lock
+
+# macOS Finder files
+.DS_Store
+
+# IDE / Editor folders
+.vscode/
+.idea/
+*.swp
